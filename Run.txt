@@ -1,0 +1,3 @@
+ & "C:/Users/sahun/OneDrive/Desktop/Mini Project/.venv/Scripts/Activate.ps1"
+
+python .\detect.py
